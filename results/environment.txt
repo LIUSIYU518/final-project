@@ -1,0 +1,4 @@
+Python 3.13.5
+NumPy 2.2.4
+Platform Linux-6.8.0-1070-azure-x86_64-with-glibc2.41
+Timing includes sorting and filling recommendations, excludes model preparation.

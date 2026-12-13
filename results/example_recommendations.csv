@@ -1,0 +1,7 @@
+scenario,method,user_id,recommended_song_ids,test_liked_song_ids
+tag,popularity,0,85 108 115 24 44,11 156
+tag,collaborative,0,115 46 18 66 101,11 156
+tag,content,0,12 21 37 39 40,11 156
+mixed,popularity,0,75 9 17 19 37,51 151 205
+mixed,collaborative,0,17 101 177 263 298,51 151 205
+mixed,content,0,94 109 192 278 17,51 151 205
